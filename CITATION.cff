@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "Interpretable Early Prediction of At-Risk Students in Engineering Education"
+message: "If you use this code or results, please cite this work."
+authors:
+  - family-names: Kuang
+    given-names: Zhekun
+date-released: 2025-09-10
+license: MIT
+repository-code: https://github.com/Kuangz/release
+
